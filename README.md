@@ -28,21 +28,15 @@ The system demonstrates basic hotel operations such as room booking, viewing roo
 
 ## 📂 Project Structure
 
-```
 hotel_mngmt_project/
 │
-├── main.java                  # Original console-based entry point
-├── Booking.java               # Booking-related logic
-├── BookingService.java        # Booking service handling
-├── Singleroom.java            # Single room class
-├── Doubleroom.java            # Double room class
-├── Food.java                  # Food ordering logic
-├── RoomType.java              # Room type enum/class
-├── HotelState.java            # Hotel state management
-├── HotelManagementUI.java     # Swing-based UI (NEW)
-├── backup/                    # Backup files
-└── README.md                  # Project documentation
-```
+├── HotelManagementUI.java
+├── README.md
+├── screenshots/
+│   ├── ui_main.png
+│   ├── ui_book_room.png
+│   └── ...
+└── .gitignore
 
 ---
 
